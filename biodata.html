@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata Saya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            margin-top: 20px;
+        }
+        .photo {
+            flex-shrink: 0;
+        }
+        .photo img {
+            width: 200px;
+            height: auto;
+            border-radius: 8px;
+            border: 2px solid #ccc;
+        }
+        .biodata {
+            flex-grow: 1;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+        .label {
+            width: 35%;
+            font-weight: bold;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Biodata Pribadi</h1>
+
+    <div class="container">
+        <div class="photo">
+            <img src="foto.jpg" alt="Foto Profil">
+        </div>
+        <div class="biodata">
+            <table>
+                <tr>
+                    <td class="label">Nama</td>
+                    <td>Qonita Ariba</td>
+                </tr>
+                <tr>
+                    <td class="label">Tempat, Tanggal Lahir</td>
+                    <td>Jember, 11 Agustus 2008</td>
+                </tr>
+                <tr>
+                    <td class="label">Jenis Kelamin</td>
+                    <td>Perempuan</td>
+                </tr>
+                <tr>
+                    <td class="label">Alamat</td>
+                    <td>Desa Tugusari Kecamatan Bangsalsari</td>
+                </tr>
+                <tr>
+                    <td class="label">Email</td>
+                    <td>nitn2915@gmail.com</td>
+                </tr>
+                <tr>
+                    <td class="label">Telepon</td>
+                    <td>0822-4533-7499</td>
+                </tr>
+                <tr>
+                    <td class="label">Hobi</td>
+                    <td>Healing</td>
+                </tr>
+                <tr>
+                    <td class="label">Sekolah</td>
+                    <td>SMK NEGERI 6 JEMBER</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
